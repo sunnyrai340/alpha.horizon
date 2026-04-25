@@ -4,7 +4,6 @@ import CinematicIntro from "./components/CinematicIntro";
 import SessionSetup from "./components/SessionSetup";
 import VotingScreen from "./components/VotingScreen";
 import ResultScreen from "./components/ResultScreen";
-import ChatAssistant from "./components/ChatAssistant";
 import { movies } from "./data/movies";
 
 export default function App() {
@@ -88,9 +87,6 @@ function AppContent() {
           </motion.div>
         )}
       </AnimatePresence>
-
-      {/* AI Chat Assistant */}
-      {!showIntro && <ChatAssistant movies={movies} />}
     </>
   );
 }
